@@ -1,0 +1,35 @@
+## General Tasks
+* Get rid of modern C++
+## Classes
+* CWanted
+* CEscalator
+* CCoverPoints
+* C3dMarkers
+* CWeapon
+* CCheckpoints
+* CMovingThings
+* CPlaneTrails
+* CPlaneTrail
+* CInterestingEvents
+* CPedList
+* CWeaponEffects
+* CFileLoader
+* CWorld
+* CCreepingFire
+* CCopPed
+* CGrassRenderer
+* CDirectory
+* CDamageManager
+* CFireManager
+* CFire
+* CExplosion
+* CBulletInfo
+* CCarCtrl
+* CPad
+* CQuadBike
+* CHeli
+* CHud
+* CAEVehicleAudioEntity
+* COcclusion
+* COccluder
+* CActiveOccluder
