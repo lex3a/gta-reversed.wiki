@@ -1,4 +1,4 @@
-General Coding Guidelines
+## General Coding Guidelines
 Don't touch old code unless it's related to your PR and you must absolutely do it to make your code work. Modifying spaces/tabs or even types will simply bloat your PR, and this will make your PR difficult to review. Instead, you can create a new PR and refactor the code your heart desires. This is not a strict rule, but please try your best.
 
 Instead of **_int_**, **_short_**, **_unsigned char_**, etc. you should use **_int32_t_**, **_int16_t_**, **_int8_t_**, **_uint32_t_**, **_uint16_t_**, etc.
@@ -20,5 +20,5 @@ Think of yourself as a R* dev in 2003 and now imagine how you should be writing 
         
     }
 
-Testing your code
+## Testing your code
 Once you're done writing your code, then please make sure to test it before you open a PR. The best way to test your code is to open the debug panel (F7), play missions, and fly across the map in hydra. You should play at least 3 different missions before you submit your PR. If there are any bugs or crashes, then try fixing them, otherwise you can always ask for help in discord. You can still open a PR but make sure to mention the issues that you need help with.
